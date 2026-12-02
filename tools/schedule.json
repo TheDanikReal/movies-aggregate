@@ -1,57 +1,51 @@
 {
-  "updated_at": "2026-11-25T22:06:33.241Z",
+  "updated_at": "2026-12-02T14:01:12.700Z",
   "movies": [
     {
-      "id": "tt0295297",
-      "name": "Гарри Поттер и Тайная комната",
+      "id": "tt0304141",
+      "name": "Гарри Поттер и узник Азкабана",
       "times": {
-        "01.12": [
+        "04.12": [
           {
-            "time": "13:00",
-            "timestamp": "2026-12-01T10:00:00.000Z"
+            "time": "14:30",
+            "timestamp": "2026-12-04T11:30:00.000Z"
           }
         ],
-        "02.12": [
+        "05.12": [
           {
-            "time": "13:00",
-            "timestamp": "2026-12-02T10:00:00.000Z"
+            "time": "14:30",
+            "timestamp": "2026-12-05T11:30:00.000Z"
           }
         ],
-        "26.11": [
+        "06.12": [
           {
-            "time": "13:00",
-            "timestamp": "2026-11-26T10:00:00.000Z"
+            "time": "17:30",
+            "timestamp": "2026-12-06T14:30:00.000Z"
           }
         ],
-        "27.11": [
+        "09.12": [
           {
-            "time": "13:00",
-            "timestamp": "2026-11-27T10:00:00.000Z"
-          }
-        ],
-        "28.11": [
-          {
-            "time": "15:15",
-            "timestamp": "2026-11-28T12:15:00.000Z"
-          }
-        ],
-        "29.11": [
-          {
-            "time": "13:00",
-            "timestamp": "2026-11-29T10:00:00.000Z"
+            "time": "14:30",
+            "timestamp": "2026-12-09T11:30:00.000Z"
           }
         ]
       },
-      "description": "Гарри Поттер переходит на второй курс Школы чародейства и волшебства Хогвартс. Эльф Добби предупреждает Гарри об опасности, которая поджидает его там, и просит больше не возвращаться в школу. Юный волшебник не следует совету эльфа и становится свидетелем таинственных событий, разворачивающихся в Хогвартсе. Вскоре Гарри и его друзья узнают о существовании Тайной Комнаты и сталкиваются с новыми приключениями, пытаясь победить темные силы.",
+      "description": "Гарри, Рон и Гермиона возвращаются на третий курс школы чародейства и волшебства Хогвартс. На этот раз они должны раскрыть тайну узника, сбежавшего из тюрьмы Азкабан, чье пребывание на воле создает для Гарри смертельную опасность.",
       "age": "12+",
       "format": "2D",
-      "poster_link": "https://image.tmdb.org/t/p/w500/33Wj3LSyoAqtqkeh7YXcVMvTQzc.jpg",
-      "backdrop_link": "https://image.tmdb.org/t/p/w500/7tbeoSTWW2cWPecjQo9fcdf0Hzv.jpg",
+      "poster_link": "https://image.tmdb.org/t/p/w500/mncDize7FLO9RBovXKZ7LefUkbu.jpg",
+      "backdrop_link": "https://image.tmdb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
       "studio": [
         {
           "id": 174,
           "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
           "name": "Warner Bros. Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 436,
+          "logo_path": null,
+          "name": "1492 Pictures",
           "origin_country": "US"
         },
         {
@@ -61,132 +55,60 @@
           "origin_country": "GB"
         },
         {
-          "id": 436,
+          "id": 19092,
           "logo_path": null,
-          "name": "1492 Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 19094,
-          "logo_path": null,
-          "name": "MIRACLE Productions",
-          "origin_country": "DE"
+          "name": "P of A Productions",
+          "origin_country": "GB"
         }
       ],
-      "rating": 7.709,
-      "length": 161,
-      "price": "7 руб.",
-      "year": "2002"
-    },
-    {
-      "id": "tt34384661",
-      "name": "Годзилла: Минус ноль",
-      "times": {
-        "01.12": [
-          {
-            "time": "15:45",
-            "timestamp": "2026-12-01T12:45:00.000Z"
-          }
-        ],
-        "02.12": [
-          {
-            "time": "15:45",
-            "timestamp": "2026-12-02T12:45:00.000Z"
-          }
-        ],
-        "26.11": [
-          {
-            "time": "15:45",
-            "timestamp": "2026-11-26T12:45:00.000Z"
-          }
-        ],
-        "27.11": [
-          {
-            "time": "15:45",
-            "timestamp": "2026-11-27T12:45:00.000Z"
-          }
-        ],
-        "28.11": [
-          {
-            "time": "13:00",
-            "timestamp": "2026-11-28T10:00:00.000Z"
-          }
-        ],
-        "29.11": [
-          {
-            "time": "15:45",
-            "timestamp": "2026-11-29T12:45:00.000Z"
-          }
-        ]
-      },
-      "description": "В 1949 году, через два года после победы над Годзиллой, бывший пилот-камикадзе Коити женат на Норико, которая чудом выжила при атаке на Токио, и они вместе воспитывают сиротку Акико как собственную дочь. Но вот Коити снова приходится сесть за штурвал самолета: город Мацумото атакует доселе неизвестный летающий монстр, похожий на дракона, и команда доктора Ноды пытается придумать, как его победить.",
-      "age": "16+",
-      "format": "2D",
-      "poster_link": "https://image.tmdb.org/t/p/w500/hSuXLuBpR96TjX9KZcAi6dLbVla.jpg",
-      "backdrop_link": "https://image.tmdb.org/t/p/w500/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-      "studio": [
-        {
-          "id": 882,
-          "logo_path": "/fRSWWjquvzcHjACbtF53utZFIll.png",
-          "name": "TOHO",
-          "origin_country": "JP"
-        },
-        {
-          "id": 12386,
-          "logo_path": "/oxvw2Mrq3GcTxFc2mlT7E5tpek7.png",
-          "name": "Robot Communications",
-          "origin_country": "JP"
-        },
-        {
-          "id": 182161,
-          "logo_path": "/wvG4lK0m76M6jK8WbWkXNecA7SP.png",
-          "name": "TOHO Studios",
-          "origin_country": "JP"
-        }
-      ],
-      "rating": 7.7,
-      "length": 119,
-      "price": "7 руб.",
-      "year": "2026"
+      "rating": 8.015,
+      "length": 142,
+      "year": "2004"
     },
     {
       "id": "tt32558705",
       "name": "Голодные игры: Рассвет Жатвы",
       "times": {
-        "01.12": [
-          {
-            "time": "18:00",
-            "timestamp": "2026-12-01T15:00:00.000Z"
-          }
-        ],
         "02.12": [
           {
             "time": "18:00",
             "timestamp": "2026-12-02T15:00:00.000Z"
           }
         ],
-        "26.11": [
+        "03.12": [
           {
-            "time": "18:00",
-            "timestamp": "2026-11-26T15:00:00.000Z"
+            "time": "12:00",
+            "timestamp": "2026-12-03T09:00:00.000Z"
           }
         ],
-        "27.11": [
+        "04.12": [
           {
-            "time": "18:00",
-            "timestamp": "2026-11-27T15:00:00.000Z"
+            "time": "17:00",
+            "timestamp": "2026-12-04T14:00:00.000Z"
           }
         ],
-        "28.11": [
+        "05.12": [
           {
-            "time": "20:10",
-            "timestamp": "2026-11-28T17:10:00.000Z"
+            "time": "19:00",
+            "timestamp": "2026-12-05T16:00:00.000Z"
           }
         ],
-        "29.11": [
+        "06.12": [
           {
-            "time": "18:00",
-            "timestamp": "2026-11-29T15:00:00.000Z"
+            "time": "14:30",
+            "timestamp": "2026-12-06T11:30:00.000Z"
+          }
+        ],
+        "08.12": [
+          {
+            "time": "17:30",
+            "timestamp": "2026-12-08T14:30:00.000Z"
+          }
+        ],
+        "09.12": [
+          {
+            "time": "17:00",
+            "timestamp": "2026-12-09T14:00:00.000Z"
           }
         ]
       },
@@ -194,7 +116,7 @@
       "age": "16+",
       "format": "2D",
       "poster_link": "https://image.tmdb.org/t/p/w500/tD4kBIthK1NFxesGT5Pj42fM5u5.jpg",
-      "backdrop_link": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "backdrop_link": "https://image.tmdb.org/t/p/w500/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
       "studio": [
         {
           "id": 1632,
@@ -221,7 +143,7 @@
           "origin_country": "DE"
         }
       ],
-      "rating": 7.8,
+      "rating": 7.7,
       "length": 150,
       "price": "10 руб.",
       "year": "2026"
@@ -230,40 +152,28 @@
       "id": "tt7081280",
       "name": "Дворняшка",
       "times": {
-        "01.12": [
+        "04.12": [
           {
-            "time": "11:30",
-            "timestamp": "2026-12-01T08:30:00.000Z"
+            "time": "13:00",
+            "timestamp": "2026-12-04T10:00:00.000Z"
           }
         ],
-        "02.12": [
+        "05.12": [
           {
-            "time": "11:30",
-            "timestamp": "2026-12-02T08:30:00.000Z"
+            "time": "13:00",
+            "timestamp": "2026-12-05T10:00:00.000Z"
           }
         ],
-        "26.11": [
+        "06.12": [
           {
-            "time": "11:30",
-            "timestamp": "2026-11-26T08:30:00.000Z"
+            "time": "13:00",
+            "timestamp": "2026-12-06T10:00:00.000Z"
           }
         ],
-        "27.11": [
+        "09.12": [
           {
-            "time": "11:30",
-            "timestamp": "2026-11-27T08:30:00.000Z"
-          }
-        ],
-        "28.11": [
-          {
-            "time": "11:30",
-            "timestamp": "2026-11-28T08:30:00.000Z"
-          }
-        ],
-        "29.11": [
-          {
-            "time": "11:30",
-            "timestamp": "2026-11-29T08:30:00.000Z"
+            "time": "13:00",
+            "timestamp": "2026-12-09T10:00:00.000Z"
           }
         ]
       },
@@ -292,43 +202,108 @@
       "year": "2026"
     },
     {
+      "id": "tt27052307",
+      "name": "Мазерати",
+      "times": {
+        "03.12": [
+          {
+            "time": "21:00",
+            "timestamp": "2026-12-03T18:00:00.000Z"
+          }
+        ],
+        "04.12": [
+          {
+            "time": "20:00",
+            "timestamp": "2026-12-04T17:00:00.000Z"
+          }
+        ],
+        "05.12": [
+          {
+            "time": "17:00",
+            "timestamp": "2026-12-05T14:00:00.000Z"
+          }
+        ],
+        "06.12": [
+          {
+            "time": "20:00",
+            "timestamp": "2026-12-06T17:00:00.000Z"
+          }
+        ],
+        "08.12": [
+          {
+            "time": "20:30",
+            "timestamp": "2026-12-08T17:30:00.000Z"
+          }
+        ],
+        "09.12": [
+          {
+            "time": "20:00",
+            "timestamp": "2026-12-09T17:00:00.000Z"
+          }
+        ]
+      },
+      "description": "В 1914 году Альфьери Мазерати открывает свою автомастерскую, а вскоре вместе с младшими братьями Биндо и Эрнесто они создают свой первый спортивный автомобиль. Так начинается история одной из известнейших автомобильных марок — Maserati. Семейному бизнесу предстоит нелегкий путь и соперничество с такими гигантами автоспорта, как Ferrari и Lamborghini.",
+      "age": "16+",
+      "format": "2D",
+      "poster_link": "https://image.tmdb.org/t/p/w500/qjYCJJj3DIn2WlZb9AzRE0hUE1H.jpg",
+      "backdrop_link": "https://image.tmdb.org/t/p/w500/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
+      "studio": [
+        {
+          "id": 52329,
+          "logo_path": null,
+          "name": "AMBI",
+          "origin_country": ""
+        },
+        {
+          "id": 242427,
+          "logo_path": null,
+          "name": "The Andrea Iervolino Company",
+          "origin_country": ""
+        },
+        {
+          "id": 209819,
+          "logo_path": "/lvqsgXsWHX4r5jBOuvbNCpZCnBf.png",
+          "name": "Bright White Light",
+          "origin_country": "GB"
+        },
+        {
+          "id": 298735,
+          "logo_path": null,
+          "name": "Kodachrome",
+          "origin_country": ""
+        },
+        {
+          "id": 308713,
+          "logo_path": null,
+          "name": "Eris Entertainment",
+          "origin_country": ""
+        },
+        {
+          "id": 200470,
+          "logo_path": null,
+          "name": "Walters Media Group",
+          "origin_country": ""
+        },
+        {
+          "id": 135021,
+          "logo_path": null,
+          "name": "Light in the Dark Productions",
+          "origin_country": "US"
+        }
+      ],
+      "rating": 0,
+      "length": 0,
+      "price": "8 руб.",
+      "year": "2026"
+    },
+    {
       "id": "tt11995650",
       "name": "Рокки — это я",
       "times": {
-        "01.12": [
-          {
-            "time": "20:40",
-            "timestamp": "2026-12-01T17:40:00.000Z"
-          }
-        ],
         "02.12": [
           {
             "time": "20:40",
             "timestamp": "2026-12-02T17:40:00.000Z"
-          }
-        ],
-        "26.11": [
-          {
-            "time": "20:40",
-            "timestamp": "2026-11-26T17:40:00.000Z"
-          }
-        ],
-        "27.11": [
-          {
-            "time": "20:40",
-            "timestamp": "2026-11-27T17:40:00.000Z"
-          }
-        ],
-        "28.11": [
-          {
-            "time": "18:00",
-            "timestamp": "2026-11-28T15:00:00.000Z"
-          }
-        ],
-        "29.11": [
-          {
-            "time": "20:40",
-            "timestamp": "2026-11-29T17:40:00.000Z"
           }
         ]
       },
@@ -369,7 +344,7 @@
           "origin_country": "AU"
         }
       ],
-      "rating": 8.349,
+      "rating": 8.382,
       "length": 128,
       "price": "8 руб.",
       "year": "2026"
