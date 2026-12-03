@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:01:12.700Z",
+  "updated_at": "2026-12-03T15:33:57.413Z",
   "movies": [
     {
       "id": "tt0304141",
@@ -69,18 +69,6 @@
       "id": "tt32558705",
       "name": "Голодные игры: Рассвет Жатвы",
       "times": {
-        "02.12": [
-          {
-            "time": "18:00",
-            "timestamp": "2026-12-02T15:00:00.000Z"
-          }
-        ],
-        "03.12": [
-          {
-            "time": "12:00",
-            "timestamp": "2026-12-03T09:00:00.000Z"
-          }
-        ],
         "04.12": [
           {
             "time": "17:00",
@@ -143,7 +131,7 @@
           "origin_country": "DE"
         }
       ],
-      "rating": 7.7,
+      "rating": 7.6,
       "length": 150,
       "price": "10 руб.",
       "year": "2026"
@@ -292,60 +280,7 @@
         }
       ],
       "rating": 0,
-      "length": 0,
-      "price": "8 руб.",
-      "year": "2026"
-    },
-    {
-      "id": "tt11995650",
-      "name": "Рокки — это я",
-      "times": {
-        "02.12": [
-          {
-            "time": "20:40",
-            "timestamp": "2026-12-02T17:40:00.000Z"
-          }
-        ]
-      },
-      "description": "Начинающий актер Сильвестр Сталлоне пишет сценарий о молодом боксере по имени Рокки. Историей заинтересовывается крупная голливудская студия, которая предлагает автору внушительный гонорар. Но Сталлоне готов продать сценарий только при условии, что сам исполнит главную роль. Продюсеры не видят в малоизвестном актере подходящего кандидата и настаивают на другой звезде. Несмотря на финансовые трудности семьи, Сталлоне отказывается от сделки и ищет способ снять фильм на своих условиях.",
-      "age": "18+",
-      "format": "2D",
-      "poster_link": "https://image.tmdb.org/t/p/w500/2N6IdO7ZGWm8sjyCOxaP36kd4ov.jpg",
-      "backdrop_link": "https://image.tmdb.org/t/p/w500/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "studio": [
-        {
-          "id": 2273,
-          "logo_path": null,
-          "name": "Eden Rock Media",
-          "origin_country": "US"
-        },
-        {
-          "id": 228329,
-          "logo_path": null,
-          "name": "Baha Productions",
-          "origin_country": "US"
-        },
-        {
-          "id": 252367,
-          "logo_path": null,
-          "name": "Fireside Films",
-          "origin_country": "US"
-        },
-        {
-          "id": 7493,
-          "logo_path": "/fHitYiGUCkRafgt6VPYQlXWLkdp.png",
-          "name": "FilmNation Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 309655,
-          "logo_path": "/9IYQkwgJlOzBiWANI6krDsE3QvR.png",
-          "name": "International Media Funds Management",
-          "origin_country": "AU"
-        }
-      ],
-      "rating": 8.382,
-      "length": 128,
+      "length": 92,
       "price": "8 руб.",
       "year": "2026"
     }
